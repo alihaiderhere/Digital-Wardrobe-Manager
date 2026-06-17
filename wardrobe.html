@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Wardrobe</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(120deg, #f093fb, #f5576c);
+    color: white;
+    text-align: center;
+}
+
+/* Loader */
+.loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: hide 2s forwards;
+}
+
+.loader h2 {
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes hide {
+    100% { opacity: 0; visibility: hidden; }
+}
+
+.box {
+    margin-top: 120px;
+}
+
+.btn {
+    display: block;
+    width: 260px;
+    margin: 15px auto;
+    padding: 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="loader">
+    <h2>🧺 Opening your wardrobe...</h2>
+</div>
+
+<div class="box">
+    <h1>Your Wardrobe</h1>
+
+    <a class="btn" href="view_items.html">👀 View Items</a>
+    <a class="btn" href="outfit.html">✨ Generate Outfit</a>
+    <a class="btn" href="MAIN.html">⬅ Back to Main</a>
+
+    <p style="margin-top:40px;">
+        ➕ Add / ➖ Remove clothes using the C++ program
+    </p>
+</div>
+
+</body>
+</html>
